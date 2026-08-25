@@ -72,7 +72,7 @@ Because the dataset is imbalanced, accuracy alone is not sufficient for evaluati
 
 
 ## Project Workflow
-
+```text
 Data Collection
       ↓
 Data Understanding
@@ -92,7 +92,7 @@ Model Evaluation
 Hyperparameter Tuning
       ↓
 Final Model Selection
-
+```
 
 
 ## Exploratory Data Analysis
@@ -239,7 +239,7 @@ pip install -r requirements.txt
 6. Run the notebook cells sequentially.
 
 ## Project Structure
-
+```text
 Customer-Transaction-Prediction/
 │
 ├── Customer_Transaction_Prediction.ipynb
@@ -247,7 +247,7 @@ Customer-Transaction-Prediction/
 ├── requirements.txt
 │
 └── data/
-    └── dataset.csv
+```    └── dataset.csv
 
 
 
