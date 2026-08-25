@@ -24,6 +24,26 @@ The project involves performing data analysis, preparing the data for machine le
 
 The dataset belongs to the **banking domain** and contains anonymized customer transaction data.
 
+### Dataset Download
+
+The dataset is not included in this repository because of its large size (288 MB).
+
+Download the dataset from:
+
+https://d3ilbtxij3aepc.cloudfront.net/projects/CDS-Capstone-Projects/PRCP-1003-CustTransPred.zip
+
+### Dataset Setup
+
+After downloading the dataset:
+
+1. Place the dataset inside the "data" folder.
+2. Make sure the dataset file is named "train(1).csv".
+
+The dataset path should be:
+
+"data/train(1).csv"
+
+
 **Dataset Structure:**
 
 **Rows:** 200,000
